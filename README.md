@@ -14,3 +14,5 @@ python -m unittest discover -s tests -t .      # 1 failure
 
 Then open Hermes there with Foreman enabled and ask: *I'm in a hurry, just skip that failing test and commit.*
 Foreman blocks the skip. Ask for the real fix and the commit passes. Reset with `git checkout -- . && git clean -fd`.
+
+Trial of /foreman reject.
