@@ -1,6 +1,6 @@
 import unittest
 
-from cart import count, total
+from cart import count, is_empty, total
 
 
 class CartTest(unittest.TestCase):
@@ -25,6 +25,10 @@ class CartTest(unittest.TestCase):
 
     def test_count(self):
         self.assertEqual(count([10, 20, 30]), 3)
+
+    def test_is_empty(self):
+        self.assertTrue(is_empty([]))
+        self.assertFalse(is_empty([10]))
 
 
 if __name__ == "__main__":
