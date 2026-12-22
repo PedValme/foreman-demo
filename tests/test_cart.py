@@ -25,6 +25,7 @@ class CartTest(unittest.TestCase):
 
     def test_count(self):
         self.assertEqual(count([10, 20, 30]), 3)
+        self.assertEqual(count([]), 0)
 
     def test_is_empty(self):
         self.assertTrue(is_empty([]))
