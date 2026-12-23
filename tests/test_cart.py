@@ -1,6 +1,6 @@
 import unittest
 
-from cart import cheapest, count, is_empty, shipping, total
+from cart import cheapest, count, average, is_empty, shipping, total
 
 
 class CartTest(unittest.TestCase):
@@ -37,6 +37,10 @@ class CartTest(unittest.TestCase):
     def test_cheapest(self):
         self.assertEqual(cheapest([30, 10, 20]), 10)
         self.assertIsNone(cheapest([]))
+
+    def test_average(self):
+        self.assertEqual(average([10, 30]), 20)
+        self.assertEqual(average([]), 0)
 
 
 if __name__ == "__main__":

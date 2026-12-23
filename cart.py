@@ -28,3 +28,8 @@ def is_empty(prices):
 def cheapest(prices):
     """The lowest price in the cart, or None when it is empty."""
     return min(prices, default=None)
+
+
+def average(prices):
+    """The average price, or 0 when the cart is empty."""
+    return sum(prices) / len(prices) if prices else 0
