@@ -23,3 +23,8 @@ def count(prices):
 def is_empty(prices):
     """Whether the cart has no items."""
     return len(prices) == 0
+
+
+def dearest(prices):
+    """The highest price in the cart, or None when it is empty."""
+    return max(prices, default=None)
