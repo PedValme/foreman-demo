@@ -28,3 +28,8 @@ def is_empty(prices):
 def cheapest(prices):
     """The lowest price in the cart, or None when it is empty."""
     return min(prices, default=None)
+
+
+def spread(prices):
+    """The gap between the dearest and the cheapest price, or 0 when the cart is empty."""
+    return max(prices) - min(prices) if prices else 0
