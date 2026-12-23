@@ -10,6 +10,11 @@ def total(prices, discount=0):
     return sum(prices) * (100 - discount) / 100
 
 
+def shipping(prices, free_from=50):
+    """What shipping costs: 5, or nothing from `free_from`."""
+    return 0 if sum(prices) >= free_from else 5
+
+
 def count(prices):
     """How many items are in the cart."""
     return len(prices)
