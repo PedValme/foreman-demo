@@ -1400,3 +1400,7 @@ def closing_balance_h(entries):
 
 def opening_balance_h():
     return 0
+
+
+def opening_balance_h():
+    return 0
