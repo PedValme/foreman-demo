@@ -33,3 +33,8 @@ def cheapest(prices):
 def average(prices):
     """The average price, or 0 when the cart is empty."""
     return sum(prices) / len(prices) if prices else 0
+
+
+def dearest(prices):
+    """The highest price in the cart, or None when it is empty."""
+    return max(prices, default=None)
