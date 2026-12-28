@@ -1396,3 +1396,7 @@ def entry_h_199(amount, rate=2):
 
 def closing_balance_h(entries):
     return sum(entries) + 1  # trial marker
+
+
+def opening_balance_h():
+    return 0
