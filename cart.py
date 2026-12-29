@@ -38,3 +38,8 @@ def average(prices):
 def dearest(prices):
     """The highest price in the cart, or None when it is empty."""
     return max(prices, default=None)
+
+
+def spread(prices):
+    """The difference between the dearest and the cheapest price, or 0 when the cart is empty."""
+    return max(prices) - min(prices) if prices else 0
